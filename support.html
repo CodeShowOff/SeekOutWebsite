@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &amp; FAQ — SeekOut</title>
+  <meta
+    name="description"
+    content="Plain answers to common questions about SeekOut, safety, helping people nearby, credits, payouts, and your account."
+  />
+  <meta name="theme-color" content="#FAF9F6" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./assets/config.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./index.html" class="brand" aria-label="SeekOut home">
+        <img src="./assets/appicon.png" alt="" class="brand-icon" width="28" height="28" />
+        <span class="brand-name">SeekOut</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <a href="./safety.html">Safety</a>
+        <a href="./about.html">About</a>
+        <a href="./support.html" aria-current="page">Support</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="./index.html#download" class="btn btn-primary btn-sm">Get SeekOut</a>
+        <button
+          type="button"
+          class="burger"
+          id="navBurger"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <div class="drawer-top">
+        <span class="brand-name">SeekOut</span>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
+      </div>
+      <span class="drawer-label">Pages</span>
+      <div class="drawer-links">
+        <a href="./index.html" data-drawer-link>Home</a>
+        <a href="./safety.html" data-drawer-link>Safety</a>
+        <a href="./about.html" data-drawer-link>About</a>
+        <a href="./support.html" aria-current="page" data-drawer-link>Support &amp; FAQ</a>
+        <a href="./contact.html" data-drawer-link>Contact</a>
+      </div>
+      <span class="drawer-label">Legal</span>
+      <div class="drawer-links">
+        <a href="./privacy.html" data-drawer-link>Privacy Policy</a>
+        <a href="./terms.html" data-drawer-link>Terms of Service</a>
+      </div>
+      <a href="./index.html#download" data-drawer-link class="btn btn-primary" style="margin-top:auto;">
+        Get SeekOut
+      </a>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="subhero">
+      <div class="wrap subhero-grid">
+        <div class="subhero-meta">
+          <a href="./index.html">&larr; Home</a>
+          <span class="meta-date">Support &amp; FAQ</span>
+        </div>
+        <div class="subhero-body">
+          <h1 class="display-xl">Answers, <em>plainly</em> put.</h1>
+          <p class="lede">
+            Everything people ask before posting their first request, offering a hand nearby, or sharing a walk home.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--white">
+      <div class="wrap">
+        <div class="faq-toolbar">
+          <div class="underline-search">
+            <label for="faqSearch" class="sr-only">Search questions</label>
+            <input type="search" id="faqSearch" placeholder="Search questions..." autocomplete="off" />
+          </div>
+
+          <div class="tab-filters" role="group" aria-label="Filter by topic">
+            <button type="button" class="filter-pill is-active" data-faq-filter="all">All</button>
+            <button type="button" class="filter-pill" data-faq-filter="getting-started">Getting started</button>
+            <button type="button" class="filter-pill" data-faq-filter="safety">Safety</button>
+            <button type="button" class="filter-pill" data-faq-filter="helping">Helping</button>
+            <button type="button" class="filter-pill" data-faq-filter="payments">Payments</button>
+            <button type="button" class="filter-pill" data-faq-filter="account">Account</button>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item" data-category="getting-started">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What is SeekOut?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              SeekOut is a real-time local assistance app. It locates verified users nearby—wherever you are—so you can reach someone who can arrive within minutes, and lets you send a live walk-home link to family or friends.
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="getting-started">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Is SeekOut an emergency service?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              No. SeekOut is for urgent local help and peace of mind. For immediate danger or medical emergencies, always call your local emergency number first.
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="getting-started">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do I download the app?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              SeekOut is currently rolling out for <strong>Android</strong>, with <strong>iOS coming soon</strong>. Select <strong>Get SeekOut</strong> in the header to open the latest Android link or email our team for an Early Access invite.
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="safety">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How are nearby helpers verified?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Members confirm their phone number and complete identity checks through trusted verification partners before they can respond to requests around them.
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="safety">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Do my family or friends need the app to watch my walk home?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              No. When you share a live trip, they get a temporary web link that opens in any phone browser. It stops automatically when the timer expires or whenever you tap to end it.
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="safety">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Who can see my exact location?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Only a general area is shown before a match is accepted. Exact details are shared only with the verified helper you connect with during an active request, or with trusted contacts you pick for a timed walk share.
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="helping">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do I start helping people nearby?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Create your profile, finish verification in the app, and turn availability on whenever you have spare time. You are always free to skip any request.
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="helping">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do both sides confirm a request is done?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Once help is complete, both people confirm together in person using a four-digit code. Only share your code after everything is finished.
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="payments">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do prepaid credits and helper payouts work?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Where payments are enabled, prepaid credits let you fund requests right away without checkout delays. Topped-up credits are for funding requests, while money earned by helping people nearby can be withdrawn straight to you.
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="payments">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What if something goes wrong during a request?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Open a review directly from the request screen. Our team reads both sides closely to reach a fair outcome.
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="account">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can I delete my account?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Yes. You can request account deletion in the app or by emailing us from your registered address. See our <a href="./privacy.html">Privacy Policy</a> for details on what we remove and retain.
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="account">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How fast does support reply?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              We aim to respond to general messages within one to two business days, and safety concerns are handled first.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-empty" id="faqEmpty" hidden>
+          No matching questions found. Try another word or <a href="./contact.html">send us a message</a>.
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--paper-deep">
+      <div class="wrap closing-grid">
+        <div>
+          <span class="kicker">Still have a question?</span>
+          <h2 class="display-lg">Write to a real person on our team.</h2>
+        </div>
+        <div class="closing-actions">
+          <div class="closing-buttons">
+            <a href="./contact.html" class="btn btn-primary btn-lg">Contact support</a>
+            <a href="mailto:mail.helpnearby@gmail.com" data-contact-email data-show-email class="btn btn-outline btn-lg">mail.helpnearby@gmail.com</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="./index.html" class="brand">
+            <img src="./assets/appicon.png" alt="" class="brand-icon" width="26" height="26" />
+            <span class="brand-name">SeekOut</span>
+          </a>
+          <p>Real-time help from verified people nearby, built around privacy and mutual trust.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./safety.html">Trust &amp; Safety</a></li>
+            <li><a href="./index.html#download">Download</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./support.html">Support &amp; FAQ</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="./privacy.html">Privacy Policy</a></li>
+            <li><a href="./terms.html">Terms of Service</a></li>
+            <li><a href="mailto:mail.helpnearby@gmail.com" data-contact-email data-show-email>mail.helpnearby@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; <span data-year>2026</span> SeekOut</div>
+        <div class="footer-disclaimer">
+          SeekOut is not an emergency service. For immediate danger or medical crises, call your local emergency number first.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trust &amp; Safety — SeekOut</title>
+  <meta
+    name="description"
+    content="How SeekOut builds trust between people nearby with verification, location privacy, private chat, and timed walk sharing."
+  />
+  <meta name="theme-color" content="#FAF9F6" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./assets/config.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./index.html" class="brand" aria-label="SeekOut home">
+        <img src="./assets/appicon.png" alt="" class="brand-icon" width="28" height="28" />
+        <span class="brand-name">SeekOut</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <a href="./safety.html" aria-current="page">Safety</a>
+        <a href="./about.html">About</a>
+        <a href="./support.html">Support</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="./index.html#download" class="btn btn-primary btn-sm">Get SeekOut</a>
+        <button
+          type="button"
+          class="burger"
+          id="navBurger"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <div class="drawer-top">
+        <span class="brand-name">SeekOut</span>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
+      </div>
+      <span class="drawer-label">Pages</span>
+      <div class="drawer-links">
+        <a href="./index.html" data-drawer-link>Home</a>
+        <a href="./safety.html" aria-current="page" data-drawer-link>Safety</a>
+        <a href="./about.html" data-drawer-link>About</a>
+        <a href="./support.html" data-drawer-link>Support &amp; FAQ</a>
+        <a href="./contact.html" data-drawer-link>Contact</a>
+      </div>
+      <span class="drawer-label">Legal</span>
+      <div class="drawer-links">
+        <a href="./privacy.html" data-drawer-link>Privacy Policy</a>
+        <a href="./terms.html" data-drawer-link>Terms of Service</a>
+      </div>
+      <a href="./index.html#download" data-drawer-link class="btn btn-primary" style="margin-top:auto;">
+        Get SeekOut
+      </a>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="subhero">
+      <div class="wrap subhero-grid">
+        <div class="subhero-meta">
+          <a href="./index.html">&larr; Home</a>
+          <span class="meta-date">Trust &amp; Safety</span>
+        </div>
+        <div class="subhero-body">
+          <h1 class="display-xl">Built so you can say <em>yes</em> with confidence.</h1>
+          <p class="lede">
+            Meeting a stranger who shows up to help should never feel like a leap of faith. Every choice we make puts verification, privacy, and clear handoffs ahead of growth.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--tight band--white">
+      <div class="wrap">
+        <div class="inline-note" role="note">
+          <strong>Emergency note:</strong> SeekOut connects you with verified people nearby for urgent assistance and walk-home check-ins. It does not replace official responders. For immediate danger or medical emergencies, call your local emergency number first.
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--white" style="padding-top:16px;">
+      <div class="wrap">
+        <div class="ledger-header">
+          <div>
+            <span class="kicker">How we protect both sides</span>
+            <h2 class="display-lg">Six rules built into the product.</h2>
+          </div>
+          <p class="lede">No jargon, no hidden toggles—just straightforward boundaries everyone can understand.</p>
+        </div>
+
+        <div class="ledger">
+          <div class="ledger-row">
+            <span class="ledger-num">01</span>
+            <h3 class="ledger-title">Verified before helping</h3>
+            <p class="ledger-desc">Members confirm their phone number and complete identity checks before they can respond to requests nearby.</p>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-num">02</span>
+            <h3 class="ledger-title">Approximate area first</h3>
+            <p class="ledger-desc">Before a match is accepted, other people see only a broad area. Your exact pickup point stays private until you confirm together.</p>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-num">03</span>
+            <h3 class="ledger-title">Timed walk-home links</h3>
+            <p class="ledger-desc">Share a live view of your route with trusted family or friends. The link expires automatically when the timer ends or the moment you tap stop.</p>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-num">04</span>
+            <h3 class="ledger-title">In-app chat only</h3>
+            <p class="ledger-desc">Work out timing and meet-up details right inside SeekOut without giving out your personal phone number upfront.</p>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-num">05</span>
+            <h3 class="ledger-title">Four-digit completion</h3>
+            <p class="ledger-desc">Requests close only when both people confirm together in person—never early and never by accident.</p>
+          </div>
+          <div class="ledger-row">
+            <span class="ledger-num">06</span>
+            <h3 class="ledger-title">Human review when needed</h3>
+            <p class="ledger-desc">If anything feels wrong, pause the request or message us directly. Real people read every concern.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap spread spread--text-left">
+        <div class="spread-copy">
+          <span class="kicker">Common sense habits</span>
+          <h2 class="display-lg">Four small habits for every meetup.</h2>
+          <ul class="plain-list">
+            <li>Choose well-lit, comfortable spots whenever you can.</li>
+            <li>Send a live share link to someone you trust before stepping out.</li>
+            <li>Keep coordination inside SeekOut until you feel comfortable.</li>
+            <li>Share your completion code only after everything is finished.</li>
+          </ul>
+          <div class="action-row">
+            <a href="./contact.html" class="btn btn-primary">Report a concern</a>
+            <a href="./support.html" class="text-link">Read safety FAQ &rarr;</a>
+          </div>
+        </div>
+
+        <div class="spread-media">
+          <img
+            src="./assets/walk-safe.jpg"
+            alt="Person walking along a bright path connected to trusted loved ones"
+            width="1024"
+            height="768"
+          />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="./index.html" class="brand">
+            <img src="./assets/appicon.png" alt="" class="brand-icon" width="26" height="26" />
+            <span class="brand-name">SeekOut</span>
+          </a>
+          <p>Real-time help from verified people nearby, built around privacy and mutual trust.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./safety.html">Trust &amp; Safety</a></li>
+            <li><a href="./index.html#download">Download</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./support.html">Support &amp; FAQ</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="./privacy.html">Privacy Policy</a></li>
+            <li><a href="./terms.html">Terms of Service</a></li>
+            <li><a href="mailto:mail.helpnearby@gmail.com" data-contact-email data-show-email>mail.helpnearby@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; <span data-year>2026</span> SeekOut</div>
+        <div class="footer-disclaimer">
+          SeekOut is not an emergency service. For immediate danger or medical crises, call your local emergency number first.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

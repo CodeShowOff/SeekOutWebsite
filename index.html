@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SeekOut — Real help from people nearby</title>
+  <meta
+    name="description"
+    content="SeekOut connects you with verified people nearby within minutes—wherever you are—when you need help, live tracking, or a trusted link shared with family."
+  />
+  <meta name="theme-color" content="#FAF9F6" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./assets/config.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./index.html" class="brand" aria-label="SeekOut home">
+        <img src="./assets/appicon.png" alt="" class="brand-icon" width="28" height="28" />
+        <span class="brand-name">SeekOut</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Primary">
+        <a href="./safety.html">Safety</a>
+        <a href="./about.html">About</a>
+        <a href="./support.html">Support</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#download" class="btn btn-primary btn-sm">Get SeekOut</a>
+        <button
+          type="button"
+          class="burger"
+          id="navBurger"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <div class="drawer-top">
+        <span class="brand-name">SeekOut</span>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
+      </div>
+
+      <span class="drawer-label">Pages</span>
+      <div class="drawer-links">
+        <a href="./index.html" aria-current="page" data-drawer-link>Home</a>
+        <a href="./safety.html" data-drawer-link>Safety</a>
+        <a href="./about.html" data-drawer-link>About</a>
+        <a href="./support.html" data-drawer-link>Support &amp; FAQ</a>
+        <a href="./contact.html" data-drawer-link>Contact</a>
+      </div>
+
+      <span class="drawer-label">Legal</span>
+      <div class="drawer-links">
+        <a href="./privacy.html" data-drawer-link>Privacy Policy</a>
+        <a href="./terms.html" data-drawer-link>Terms of Service</a>
+      </div>
+
+      <a href="#download" data-drawer-link class="btn btn-primary" style="margin-top:auto;">
+        Get SeekOut
+      </a>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Opening Hero: Asymmetric Broadsheet -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 class="display-xl">Help is <em>closer</em> than you think.</h1>
+          <p class="lede">
+            Reach verified people nearby—wherever you are—who can track your request, respond in minutes, and come help when it matters.
+          </p>
+          <div class="action-row">
+            <a href="#download" class="btn btn-primary btn-lg">Get SeekOut</a>
+            <a href="./safety.html" class="text-link">Read how safety works &rarr;</a>
+          </div>
+          <div class="hero-footnote">
+            <span>Android available &middot; iOS coming soon</span>
+            <span>Verified helpers nearby</span>
+            <span>Live location stops when you arrive</span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="./assets/hero-visual.jpg"
+            alt="Smartphone displaying a neighborhood route connecting two people nearby"
+            class="hero-img"
+            width="1024"
+            height="768"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Ruled Ledger: Everyday Situations (Zero Cards) -->
+    <section class="band band--white band--rule-top">
+      <div class="wrap">
+        <div class="ledger-header">
+          <div>
+            <span class="kicker">When you open it</span>
+            <h2 class="display-lg">Wherever you get stuck, someone is already nearby.</h2>
+          </div>
+          <p class="lede">
+            You do not have to know the area or call ten favors. SeekOut reaches verified people close to where you are right now.
+          </p>
+        </div>
+
+        <div class="ledger">
+          <div class="ledger-row">
+            <span class="ledger-num">01</span>
+            <h3 class="ledger-title">A dead battery or flat tire</h3>
+            <p class="ledger-desc">Stranded in a parking lot or on the side of the road. Alert verified users nearby who can reach you fast with a hand or jumper cables.</p>
+          </div>
+
+          <div class="ledger-row">
+            <span class="ledger-num">02</span>
+            <h3 class="ledger-title">Urgent help in an unfamiliar place</h3>
+            <p class="ledger-desc">In a new city, across campus, or stuck with something unexpected. Find a real, verified person close by instead of figuring it out alone.</p>
+          </div>
+
+          <div class="ledger-row">
+            <span class="ledger-num">03</span>
+            <h3 class="ledger-title">The late walk from the station</h3>
+            <p class="ledger-desc">Send a temporary live map link to family or a friend. They follow your route in their browser—no app needed on their phone.</p>
+          </div>
+
+          <div class="ledger-row">
+            <span class="ledger-num">04</span>
+            <h3 class="ledger-title">Showing up &amp; earning nearby</h3>
+            <p class="ledger-desc">Whenever your schedule is open, respond to requests around you and withdraw what you earn straight from the app.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story 1: Asymmetric Spread (Media Left) -->
+    <section class="band">
+      <div class="wrap spread spread--media-first">
+        <div class="spread-media">
+          <img
+            src="./assets/neighbor-help.jpg"
+            alt="A neighbor lending a hand with groceries next to a parked car on a quiet street"
+            width="1024"
+            height="768"
+          />
+        </div>
+
+        <div class="spread-copy">
+          <span class="kicker">Real-time response</span>
+          <h2 class="display-lg">Anyone nearby. <em>Verified</em> first.</h2>
+          <p class="lede">
+            Before someone can respond to a request, they confirm their phone number and identity. SeekOut matches you live with people close by—while keeping exact addresses private until you both say yes.
+          </p>
+          <ul class="plain-list">
+            <li>General area only before a match is confirmed</li>
+            <li>In-app messaging so you keep your personal number private</li>
+            <li>Mutual in-person code wraps up every request cleanly</li>
+          </ul>
+          <div class="action-row">
+            <a href="./about.html" class="text-link">Why we started SeekOut &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story 2: Asymmetric Spread (Text Left) -->
+    <section class="band band--white band--rule-top">
+      <div class="wrap spread spread--text-left">
+        <div class="spread-copy">
+          <span class="kicker">Walk home sharing</span>
+          <h2 class="display-lg">Quiet company when you want it.</h2>
+          <p class="lede">
+            Start a timed share link before you leave. Whoever you pick can follow your route right from a text message, and the link shuts off automatically once you are back.
+          </p>
+          <div class="action-row">
+            <a href="./safety.html" class="text-link">See our safety approach &rarr;</a>
+          </div>
+        </div>
+
+        <div class="spread-media">
+          <img
+            src="./assets/walk-safe.jpg"
+            alt="Person walking along a sunny path with a live trail linking to loved ones ahead"
+            width="1024"
+            height="768"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Vertical Hairline Columns: How It Works (Zero Boxes) -->
+    <section class="band">
+      <div class="wrap">
+        <div class="ledger-header">
+          <div>
+            <span class="kicker">Three steps</span>
+            <h2 class="display-lg">Simple enough to use with one hand.</h2>
+          </div>
+          <p class="lede">No endless forms or noisy neighborhood feeds.</p>
+        </div>
+
+        <div class="columns-3">
+          <div class="col-item">
+            <span class="col-index">Step 01</span>
+            <h3>Say what you need</h3>
+            <p>Write a sentence or two about what is happening. Verified SeekOut users near your location get notified right away.</p>
+          </div>
+
+          <div class="col-item">
+            <span class="col-index">Step 02</span>
+            <h3>Track &amp; meet live</h3>
+            <p>See when a helper accepts and follow their arrival live, coordinate in chat, and share a timed trip link if you like.</p>
+          </div>
+
+          <div class="col-item">
+            <span class="col-index">Step 03</span>
+            <h3>Confirm together</h3>
+            <p>Share the four-digit handoff code once everything is finished. Credits and thank-yous settle right away.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deep Forest Manifesto -->
+    <section class="band band--forest">
+      <div class="wrap manifesto">
+        <blockquote>
+          “Wherever you are, someone willing to help is usually closer than you think. SeekOut just connects you in real time when it counts.”
+        </blockquote>
+        <div class="manifesto-side">
+          <span class="kicker kicker--light">SeekOut</span>
+          <p>
+            No ads chasing your attention. No location running in the background without your say-so. Just a practical tool for showing up locally.
+          </p>
+          <a href="./about.html" class="text-link text-link--light">Read our story &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Download Band -->
+    <section class="band band--paper-deep" id="download">
+      <div class="wrap closing-grid">
+        <div>
+          <span class="kicker">Download</span>
+          <h2 class="display-lg">Ready when your day takes a turn.</h2>
+        </div>
+
+        <div class="closing-actions">
+          <div class="closing-buttons">
+            <button type="button" class="btn btn-primary btn-lg" data-download="android">
+              Download for Android
+            </button>
+            <button type="button" class="btn btn-soon btn-lg" disabled aria-disabled="true" title="SeekOut for iOS is coming soon">
+              Download for iOS
+              <span class="soon-tag">Coming soon</span>
+            </button>
+          </div>
+          <p class="closing-meta">
+            Questions first? Check <a href="./support.html">Support &amp; FAQ</a> or <a href="./contact.html">write to us</a>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="./index.html" class="brand">
+            <img src="./assets/appicon.png" alt="" class="brand-icon" width="26" height="26" />
+            <span class="brand-name">SeekOut</span>
+          </a>
+          <p>Real-time help from verified people nearby, built around privacy and mutual trust.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./safety.html">Trust &amp; Safety</a></li>
+            <li><a href="#download">Download</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./support.html">Support &amp; FAQ</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="./privacy.html">Privacy Policy</a></li>
+            <li><a href="./terms.html">Terms of Service</a></li>
+            <li><a href="mailto:mail.helpnearby@gmail.com" data-contact-email data-show-email>mail.helpnearby@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; <span data-year>2026</span> SeekOut</div>
+        <div class="footer-disclaimer">
+          SeekOut is not an emergency service. For immediate danger or medical crises, call your local emergency number first.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Early Access Modal -->
+  <div class="modal-backdrop" id="earlyAccessModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <div>
+          <span class="kicker" id="modalPlatformTag" style="margin-bottom:6px;">Early Access</span>
+          <h3 id="modalTitle" class="modal-title">Get SeekOut</h3>
+        </div>
+        <button type="button" class="drawer-close" id="modalCloseBtn" aria-label="Close">&times;</button>
+      </div>
+
+      <p class="modal-desc" id="modalDesc">
+        Public store links are opening soon. Email us for the latest invite.
+      </p>
+
+      <div class="modal-email-row">
+        <span id="modalEmailText">mail.helpnearby@gmail.com</span>
+        <button type="button" class="text-link" id="copyEmailBtn" style="font-size:13px;">Copy</button>
+      </div>
+
+      <div class="modal-actions">
+        <a href="mailto:mail.helpnearby@gmail.com" id="modalMailtoBtn" class="btn btn-primary" style="flex:1;">
+          Email for Access
+        </a>
+        <button type="button" class="btn btn-outline" id="modalDismissBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
