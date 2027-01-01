@@ -99,7 +99,8 @@
 
   androidBtn?.addEventListener("click", (e) => {
     if (androidBtn.tagName === "A") {
-      if (!androidApkUrl) {
+      const href = (androidBtn.getAttribute("href") || "").trim();
+      if (!androidApkUrl && (!href || href === "#")) {
         e.preventDefault();
         openModal("Android");
       }
