@@ -10,8 +10,8 @@ window.SEEKOUT_SITE_CONFIG = {
       ? "http://localhost:3001"
       : "https://helpnearby.app",
 
-  // Replace with your direct Android APK GitHub Release or Play Store link when published
-  androidApkUrl: "",
+  // Direct Android APK GitHub Releases link
+  androidApkUrl: "https://github.com/CodeShowOff/SeekOutWebsite/releases",
 
   // Replace with your iOS TestFlight or App Store link when published
   iosAppUrl: "",

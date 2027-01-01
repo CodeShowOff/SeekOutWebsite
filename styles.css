@@ -303,6 +303,16 @@ img {
   border-left: 1px solid var(--rule);
 }
 
+.prerelease-tag {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(250, 249, 246, 0.88);
+  padding-left: 10px;
+  border-left: 1px solid rgba(250, 249, 246, 0.3);
+}
+
 .btn-sm {
   min-height: 38px;
   padding: 7px 16px;

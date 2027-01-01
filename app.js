@@ -89,7 +89,22 @@
     document.body.style.overflow = "";
   };
 
-  androidBtn?.addEventListener("click", () => {
+  document.querySelectorAll("[data-android-download-link]").forEach((el) => {
+    if (androidApkUrl && el.tagName === "A") {
+      el.setAttribute("href", androidApkUrl);
+      el.setAttribute("target", "_blank");
+      el.setAttribute("rel", "noopener noreferrer");
+    }
+  });
+
+  androidBtn?.addEventListener("click", (e) => {
+    if (androidBtn.tagName === "A") {
+      if (!androidApkUrl) {
+        e.preventDefault();
+        openModal("Android");
+      }
+      return;
+    }
     if (androidApkUrl) window.open(androidApkUrl, "_blank", "noopener,noreferrer");
     else openModal("Android");
   });
